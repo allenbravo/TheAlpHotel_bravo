@@ -12,6 +12,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TheAlpHotel_bravo">
         <activity
+            android:name=".UserIcon"
+            android:exported="false"
+            android:label="@string/title_activity_user_icon"
+            android:theme="@style/Theme.TheAlpHotel_bravo" />
+        <activity
+            android:name=".Booking"
+            android:exported="false"
+            android:label="@string/title_activity_booking"
+            android:theme="@style/Theme.TheAlpHotel_bravo" />
+        <activity
             android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"

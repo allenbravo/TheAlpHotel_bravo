@@ -40,6 +40,7 @@ android {
 }
 
 dependencies {
+
     implementation("io.coil-kt:coil-compose:2.5.0")
     implementation("com.google.code.gson:gson:2.13.2")
     implementation(libs.androidx.core.ktx)
