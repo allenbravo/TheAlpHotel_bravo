@@ -78,7 +78,8 @@ class MainActivity : ComponentActivity() {
                             LaunchedEffect(hotelId) {
                                 try {
                                     val fileName = "hotels_details.$hotelId.json"
-                                    val json = context.assets.open(fileName).bufferedReader().use { it.readText() }
+                                    val json = context.assets.open(fileName).bufferedReader()
+                                        .use { it.readText() }
                                     details = Gson().fromJson(json, HotelDetails::class.java)
                                 } catch (e: Exception) {
                                     e.printStackTrace()
