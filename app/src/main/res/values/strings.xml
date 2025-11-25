@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">TheAlpHotel_bravo</string>
+    <string name="title_activity_booking_confirm_screen">BookingConfirmScreen</string>
 </resources>
