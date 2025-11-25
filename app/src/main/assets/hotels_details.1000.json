@@ -41,7 +41,7 @@
             "room_bed_type" : "1 double bed, 2 single beds" ,
             "room_total_number_of_guests" : 6,
             "room_features" : ["Entire apartment","45 m²","Private kitchenette","Dishwasher","Flat-screen TV","Flat-screen TV","Balcony"
-                ,"Mountain view","Coffee machine"],
+            ,"Mountain view","Coffee machine"],
             "room_price_for_one_night" : 185
         }
     ]
